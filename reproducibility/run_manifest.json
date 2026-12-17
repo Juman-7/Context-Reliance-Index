@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-17",
+  "python": "3.13.17",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "splits": {
+    "figshare_md5": "9ef7f04f9dd587c597f2a3c3c1df6264",
+    "ham_md5": "e6c6a56c1602b7fd9ab0ab00a8c754a0"
+  },
+  "artifact_counts": {
+    "splits": 2,
+    "pkls": 140,
+    "weights": 168
+  }
+}
