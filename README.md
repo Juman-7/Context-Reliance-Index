@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341375.svg)](https://doi.org/10.5281/zenodo.25341375)
+
 # Tumor Reliance Index (TRI) — Code and Reproducibility
 
 This repository contains the code and experimental artifacts used in our paper:
