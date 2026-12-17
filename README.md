@@ -114,13 +114,15 @@ The verification script reads 90 prediction files:
 
 These files are used to verify the results reported in Tables 1, 4, and 13. The remaining prediction files are included for the other experimental comparisons and supplementary analyses, including donor matching and boundary sensitivity.
 
-## Trained model weights
+```markdown
+## Weights
 
-The trained model weights are not stored directly in this GitHub repository because of their file sizes. They are archived separately on Zenodo.
-
-**Zenodo DOI:** `10.5281/zenodo.<weights-id>`
-
-The weights are required for supplementary experiments involving boundary sensitivity and donor-number sensitivity. They are not needed to run the main verification script:
+`artifacts/weights/` is not tracked in the git repository because of file
+size. Trained model weights are available from the corresponding author on
+request (see Contact section). They are needed only for the supplementary
+boundary-sensitivity and donor-number experiments; they are **not**
+required to run `scripts/verify_results.py`, which uses the 150 per-slice
+prediction pickles already included in this repository.
 
 ```bash
 python scripts/verify_results.py
