@@ -24,5 +24,7 @@
   "table13_figshare_TRI_CI_high": 0.6153697991064644,
   "table13_figshare_minus_ham": 0.5748682577239993,
   "table13_figshare_minus_ham_CI_low": 0.5387612086955333,
-  "table13_figshare_minus_ham_CI_high": 0.6091130714610188
+  "table13_figshare_minus_ham_CI_high": 0.6091130714610188,
+  "table1_RN18_full_box_TRI_mean": 0.591,
+  "table1_RN18_full_box_TRI_sd":   0.014
 }

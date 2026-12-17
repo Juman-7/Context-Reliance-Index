@@ -38,10 +38,11 @@ for key, path in [("split_figshare_md5", ART/"splits/figshare_splits_v2.csv"),
 
 # Table 1
 for tag, ck, m in [
-    ("RN18_full", ART/"predictions/ckpt_5fold_resnet", "full"),
-    ("RN18_gate", ART/"predictions/ckpt_5fold_resnet", "gate"),
-    ("EN_full",   ART/"predictions/ckpt_5fold_effnet", "full"),
-    ("EN_gate",   ART/"predictions/ckpt_5fold_effnet", "gate"),
+    ("RN18_full",     ART/"predictions/ckpt_5fold_resnet",     "full"),
+    ("RN18_gate",     ART/"predictions/ckpt_5fold_resnet",     "gate"),
+    ("RN18_full_box", ART/"predictions/ckpt_5fold_full_box",   "full_box"),   # ← add this line
+    ("EN_full",       ART/"predictions/ckpt_5fold_effnet",     "full"),
+    ("EN_gate",       ART/"predictions/ckpt_5fold_effnet",     "gate"),
 ]:
     per_seed = []
     for s in SEEDS:
