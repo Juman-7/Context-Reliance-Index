@@ -168,7 +168,7 @@ Further details about the experimental setup, data splits, and verification proc
 
 ## Citation
 
-If you use the TRI implementation or experimental materials in this repository, please cite our paper:
+If you use the CRI implementation or experimental materials in this repository, please cite our paper:
 
 ```text
 Das, J., Akando, M. H., & Iqbal, M. S. (2026).
