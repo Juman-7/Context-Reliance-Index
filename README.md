@@ -1,4 +1,3 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341375.svg)](https://doi.org/10.5281/zenodo.25341375)
 
 # Context Reliance Index (CRI) — Code and Reproducibility
 
