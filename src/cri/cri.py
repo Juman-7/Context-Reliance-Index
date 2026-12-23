@@ -1,4 +1,4 @@
-"""Core TRI computations (numpy)."""
+"""Core CRI computations (numpy)."""
 
 import numpy as np
 
