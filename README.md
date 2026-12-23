@@ -1,10 +1,10 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25341375.svg)](https://doi.org/10.5281/zenodo.25341375)
 
-# Tumor Reliance Index (TRI) — Code and Reproducibility
+# Context Reliance Index (CRI) — Code and Reproducibility
 
 This repository contains the code and experimental artifacts used in our paper:
 
-**The Tumor Reliance Index: Auditing Class-Informative Context Over-Reliance in Brain Tumor MRI Classifiers**
+**The Context Reliance Index: Auditing Class-Informative Context Over-Reliance in Brain Tumor MRI Classifiers**
 
 **Authors:** Juman Das, Md. Hemel Akando, and Md. Shahid Iqbal (2026).
 
@@ -33,8 +33,8 @@ TOTAL: 18/18 PASS
 The verification covers:
 
 - MD5 checksums of the frozen data splits.
-- Seed-level TRI means and standard deviations reported in Table 1.
-- Per-class TRI values reported in Table 4.
+- Seed-level CRI means and standard deviations reported in Table 1.
+- Per-class CRI values reported in Table 4.
 - Bootstrap confidence intervals reported in Table 13.
 
 The script checks the saved experimental results against the values recorded for the paper.
@@ -57,7 +57,7 @@ tri_repo/
 │   └── verify_results.py
 │
 ├── src/
-│   └── tri/              # TRI calculation and intervention code
+│   └── cri/              # CRI calculation and intervention code
 │
 ├── paper/
 │   ├── tables/           # Exported result tables
@@ -172,8 +172,8 @@ If you use the TRI implementation or experimental materials in this repository, 
 
 ```text
 Das, J., Akando, M. H., & Iqbal, M. S. (2026).
-The Tumor Reliance Index: Auditing Class-Informative
-Context Over-Reliance in Brain Tumor MRI Classifiers.
+The Context Reliance Index: Auditing Class-Informative Context Use
+in Medical Image Classifiers.
 ```
 
 The repository release will also have a DOI through Zenodo. Please use the DOI provided by the Zenodo badge at the top of this repository when citing the code.
