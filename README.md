@@ -175,7 +175,6 @@ The Context Reliance Index: Auditing Class-Informative Context Use
 in Medical Image Classifiers.
 ```
 
-The repository release will also have a DOI through Zenodo. Please use the DOI provided by the Zenodo badge at the top of this repository when citing the code.
 
 ## Contact
 
